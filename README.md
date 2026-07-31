@@ -100,17 +100,7 @@ public class JoyalV {
 
 </div>
 
----
 
-## 🔥 Streak Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=JOYAL1008&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
-
-</div>
-
----
 
 ## 📈 Activity Graph
 
@@ -122,13 +112,7 @@ public class JoyalV {
 
 ---
 
-## 🏆 Trophy Wall
 
-<div align="center">
-
-[![Trophy](https://github-profile-trophy.vercel.app/?username=JOYAL1008&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/JOYAL1008)
-
-</div>
 
 ---
 
@@ -152,9 +136,9 @@ public class JoyalV {
 
 | 🎯 Category | 📊 Count | 📝 Details |
 |:---:|:---:|:---:|
-| 🎬 Video Editing Projects | **15+** | Professional edits for clients & personal brand |
-| 🪪 Visiting Card Designs | **7+** | Custom brand identity cards |
-| 🖼️ Poster Designs | **15+** | Creative posters for events & promotions |
+| 🎬 Video Editing Projects | **25+** | Professional edits for clients & personal brand |
+| 🪪 Visiting Card Designs | **20+** | Custom brand identity cards |
+| 🖼️ Poster Designs | **30+** | Creative posters for events & promotions |
 
 </div>
 
