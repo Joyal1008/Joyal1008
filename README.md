@@ -87,18 +87,7 @@ public class JoyalV {
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-<a href="https://github.com/JOYAL1008">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JOYAL1008&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-<a href="https://github.com/JOYAL1008">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JOYAL1008&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
-
-</div>
 
 
 
@@ -136,9 +125,9 @@ public class JoyalV {
 
 | 🎯 Category | 📊 Count | 📝 Details |
 |:---:|:---:|:---:|
-| 🎬 Video Editing Projects | **25+** | Professional edits for clients & personal brand |
-| 🪪 Visiting Card Designs | **20+** | Custom brand identity cards |
-| 🖼️ Poster Designs | **30+** | Creative posters for events & promotions |
+| 🎬 Video Editing Projects | Professional edits for clients & personal brand |
+| 🪪 Visiting Card Designs | Custom brand identity cards |
+| 🖼️ Poster Designs | Creative posters for events & promotions |
 
 </div>
 
