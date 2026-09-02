@@ -110,9 +110,9 @@ public class JoyalV {
 
 | 🎯 Category | 📊 Count | 📝 Details |
 |:---:|:---:|:---:|
-| 🎬 Video Editing Projects | **25+** | Professional edits for clients & personal brand |
-| 🪪 Visiting Card Designs | **20+** | Custom brand identity cards |
-| 🖼️ Poster Designs | **30+** | Creative posters for events & promotions |
+| 🎬 Video Editing Projects | Professional edits for clients & personal brand |
+| 🪪 Visiting Card Designs | Custom brand identity cards |
+| 🖼️ Poster Designs | Creative posters for events & promotions |
 
 </div>
 
@@ -155,7 +155,7 @@ public class JoyalV {
 🎨 UI/UX Design      →  Figma · Wireframing · Prototyping
 ⚙️  DSA              →  Advanced Algorithms · Problem Solving
 🐍 Python            →  Scripting · Automation · Libraries
-☁️  Exploring        →  Cloud Basics · Version Control Best Practices
+☁️ Exploring        →  Cloud Basics · Version Control Best Practices
 ```
 
 ---
